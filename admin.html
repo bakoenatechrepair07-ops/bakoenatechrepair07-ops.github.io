@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review Admin | Bakoena Tech & Repairs</title><link rel="stylesheet" href="style.css">
+<style>
+.admin-wrap{max-width:900px;margin:48px auto;padding:20px}.admin-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;padding:22px;margin:16px 0;color:#10233d}.admin-panel input{width:100%;padding:12px;margin:7px 0 14px;border:1px solid #ccd5e1;border-radius:8px}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.admin-actions button{padding:10px 16px;border:0;border-radius:8px;cursor:pointer}.approve{background:#d9f5e5;color:#075b31}.reject{background:#ffe2e2;color:#8c2020}.pending-review{border-top:1px solid #e4eaf1;padding:18px 0}.muted{color:#63748a}.admin-status{padding:10px 0}
+</style></head><body>
+<main class="admin-wrap"><a href="index.html">← Back to website</a><h1>Customer review dashboard</h1>
+<p class="muted">Sign in to review customer submissions. Only approved reviews appear publicly.</p>
+<section class="admin-panel" id="login-panel"><h2>Administrator sign-in</h2>
+<form id="login-form"><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="btn primary" type="submit">Sign in</button></form><p id="login-status" class="admin-status" role="status"></p></section>
+<section class="admin-panel" id="dashboard" hidden><div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><h2>Pending reviews</h2><button id="signout" class="btn outline">Sign out</button></div><p id="admin-status" class="admin-status" role="status"></p><div id="pending-list"></div></section>
+</main><script type="module" src="admin.js"></script></body></html>

@@ -60,3 +60,15 @@
 @media(max-width:900px){.fee-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.vision-grid,.partnership-section{grid-template-columns:1fr;gap:18px}.fee-grid{grid-template-columns:1fr 1fr}.product-photo{height:130px}}
 @media(max-width:480px){.fee-grid{grid-template-columns:1fr}.feedback-form{padding:18px}.partnership-art{min-height:210px}}
+
+/* Customer reviews */
+.review-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.consent-line{display:flex!important;gap:10px;align-items:flex-start;font-size:.9rem}
+.consent-line input{width:auto!important;margin-top:4px}
+.review-summary{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px;background:#eef4fb;border-radius:12px;margin-bottom:14px}
+.public-review-card{padding:18px 0;border-bottom:1px solid #dce4ef}
+.review-stars{color:#d69219;letter-spacing:2px;margin-bottom:6px}
+.public-review-card p{margin:8px 0}
+.public-review-card small{color:#718096}
+.admin-entry{margin-top:20px;font-size:.85rem}
+@media(max-width:760px){.review-layout{grid-template-columns:1fr}}

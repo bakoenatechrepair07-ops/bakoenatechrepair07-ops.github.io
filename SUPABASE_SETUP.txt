@@ -1,0 +1,57 @@
+BAKOENA TECH & REPAIRS — PRIVATE REVIEW APPROVAL DASHBOARD
+
+WHAT THIS DOES
+- Customer submits a rating and written review on index.html.
+- Reviews are stored privately in Supabase with status "pending".
+- The public website shows approved reviews only.
+- You sign in at /admin.html to approve or reject submissions.
+- No WhatsApp message is sent for feedback.
+- The website does not store passwords; Supabase Authentication handles admin sign-in.
+
+IMPORTANT: THIS NEEDS ONE-TIME SETUP
+GitHub Pages is static hosting and cannot safely store submissions by itself. This package connects it to Supabase. The review system will remain disconnected until you complete these steps.
+
+1) CREATE A SUPABASE PROJECT
+- Go to https://supabase.com and create a project.
+- Keep your database password private.
+- Open Project Settings > API.
+- Copy the Project URL and anon/public key.
+- Open supabase-config.js and replace the two PASTE_ placeholders.
+- NEVER paste a service_role key into website files or share it in public.
+
+2) CREATE THE DATABASE TABLE
+- In Supabase, open SQL Editor > New query.
+- Open supabase-schema.sql from this package.
+- Run the table and policy SQL first, but STOP before the two admin policies if the UUID is not yet known.
+- Create your admin account under Authentication > Users (invite/create a user using your email).
+- Copy the user's UUID from the Users page.
+- Replace YOUR_ADMIN_USER_UUID in the two admin policies with that UUID (keep the single quotes) and run those two policies.
+- Use a strong, unique password. Do not share it.
+
+3) PUBLISH
+- Upload/replace index.html, style.css, script.js.
+- Upload reviews.js, admin.html, admin.js, supabase-config.js.
+- Upload all images/ files and preserve the folder structure.
+- Keep supabase-schema.sql and this guide somewhere private for your setup records; they do not need to be published.
+- Commit changes to the GitHub Pages branch.
+
+4) USE YOUR DASHBOARD
+- Open https://YOUR-WEBSITE-ADDRESS/admin.html
+- Sign in with the Supabase admin email and password.
+- Pending reviews appear in the dashboard.
+- Press Approve to publish, or Reject to keep it off the public site.
+- Sign out when finished.
+
+5) TEST
+- Submit a test review using the public website.
+- Confirm it appears as pending in admin.html.
+- Approve it and refresh the public Reviews section.
+- Test from a separate browser/private tab to check public visibility.
+
+SECURITY NOTES
+- The anon/public key is intended for browser use only when Row Level Security is enabled.
+- Never use the service_role/secret key in HTML or JavaScript.
+- Only the admin UUID added in the SQL policies can view pending/rejected reviews and moderate them.
+- Public visitors can insert pending reviews and read approved reviews only.
+- Do not publish customer contact details or sensitive information in review text. Ask customers not to include phone numbers, addresses, order details or other private information.
+- Review approval does not prove a transaction. Publish genuine customer feedback only and obtain consent.

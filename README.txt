@@ -36,7 +36,7 @@ BUSINESS CONTENT
 - Supplier and company partnership enquiries
 - Funders, sponsors and donor support invitation
 - Planned Internet Café section, clearly marked as upcoming
-- Customer feedback form that opens a prefilled WhatsApp message
+- Customer review form connected to a private moderation queue (requires Supabase setup)
 - Workshop described as home-based; exact home address is not shown publicly for safety. Visits by appointment only.
 
 IMPORTANT
@@ -55,3 +55,7 @@ TEST AFTER PUBLISHING
 
 
 LATEST PRICE UPDATE: Android screen replacement R350; iPhone screen replacement R450; earpods R70; charging cable R30; fast charging cable R70; charger adapter R50; laptop charger R250; screen protector R50; pouch R50; SIM tray R50; tripod R100; power bank R100-R300; repair training R750-R3000; Android/iPhone bypass service R400-R2000.
+
+
+CUSTOMER REVIEWS
+See SUPABASE_SETUP.txt. Reviews are submitted directly to Supabase, held as pending, and only published after admin approval at admin.html. Feedback is not sent to WhatsApp.
