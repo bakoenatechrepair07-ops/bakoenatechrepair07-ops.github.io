@@ -1,28 +1,38 @@
 const PHONE = "27682796195";
 const products = [
-  {id:"hp-laptop",name:"HP laptops",category:"laptops",tag:"COMPUTERS",symbol:"▰",desc:"Ask about available HP laptop models, specifications and condition.",price:"From R1,000"},
-  {id:"hp-3rd-gen",name:"HP 3rd Gen",category:"laptops",tag:"LAPTOPS",symbol:"▰",desc:"HP 3rd generation computer.",price:"R1,000"},
-  {id:"dynabook-i3-10th",name:"Dynabook Core i3 10th Gen",category:"laptops",tag:"LAPTOPS",symbol:"▰",desc:"Dynabook laptop with Intel Core i3 10th generation processor.",price:"R2,300"},
-  {id:"lenovo-i3-6th",name:"Lenovo Core i3 6th Gen",category:"laptops",tag:"LAPTOPS",symbol:"▰",desc:"Lenovo laptop with Intel Core i3 6th generation processor.",price:"R1,100"},
-  {id:"flatbox-i3-4th",name:"Core i3 4th Gen Flat Box",category:"laptops",tag:"COMPUTERS",symbol:"▣",desc:"Flat-box desktop computer with Intel Core i3 4th generation processor.",price:"R850"},
-  {id:"desktop",name:"Desktop computers",category:"laptops",tag:"COMPUTERS",symbol:"▣",desc:"Enquire about desktop computers and suitable setups.",price:"Price on enquiry"},
-  {id:"iphone",name:"iPhones",category:"phones",tag:"SMARTPHONES",symbol:"▯",desc:"Ask about available iPhone models, storage and condition.",price:"Price on enquiry"},
-  {id:"samsung",name:"Samsung A-series",category:"phones",tag:"SMARTPHONES",symbol:"▯",desc:"Enquire about Samsung A-series models and availability.",price:"Price on enquiry"},
-  {id:"smartwatch",name:"Smartwatches",category:"smart",tag:"SMART TECH",symbol:"◷",desc:"Ask about smartwatch styles, features and compatibility.",price:"Price on enquiry"},
-  {id:"monitor-19-samsung",name:"Samsung 19-inch Monitor",category:"monitors",tag:"MONITORS",symbol:"▣",desc:"Samsung 19-inch computer monitor.",price:"R170–R270"},
-  {id:"processor-i5-12th",name:"Intel Core i5 12th Gen Processor",category:"processors",tag:"PROCESSORS",symbol:"▦",desc:"Intel Core i5 12th generation processor.",price:"R2,500"},
-  {id:"tv-32-plasma",name:"32-inch Plasma TV",category:"tvs",tag:"TELEVISIONS",symbol:"▣",desc:"32-inch plasma television (non-Smart).",price:"R1,500"},
-  {id:"tv-32-smart",name:"32-inch Smart TV",category:"tvs",tag:"SMART TVS",symbol:"▣",desc:"32-inch Smart television.",price:"R1,800"},
-  {id:"tv-40-plasma",name:"40-inch Plasma TV",category:"tvs",tag:"TELEVISIONS",symbol:"▣",desc:"40-inch plasma television (non-Smart).",price:"R2,100"},
-  {id:"tv-40-smart",name:"40-inch Smart TV",category:"tvs",tag:"SMART TVS",symbol:"▣",desc:"40-inch Smart television.",price:"R2,600"},
-  {id:"tv-remote",name:"Plasma TV Remote",category:"accessories",tag:"TV ACCESSORIES",symbol:"▤",desc:"Remote control for plasma televisions. Confirm compatibility before purchase.",price:"R50"},
-  {id:"cables",name:"Charging cables",category:"accessories",tag:"ACCESSORIES",symbol:"〰",desc:"Tell us which connector you need: USB-C, Lightning or another type.",price:"Price on enquiry"},
-  {id:"pouches",name:"Phone pouches",category:"accessories",tag:"PROTECTION",symbol:"▱",desc:"Share your phone model so we can check the right fit.",price:"Price on enquiry"},
-  {id:"protectors",name:"Screen protectors",category:"accessories",tag:"PROTECTION",symbol:"◇",desc:"Ask about screen protection for your phone model.",price:"Price on enquiry"},
-  {id:"sim-trays",name:"SIM trays",category:"parts",tag:"REPAIR PARTS",symbol:"▤",desc:"Send your exact phone model for a parts enquiry.",price:"Price on enquiry"},
-  {id:"screens",name:"Phone screens",category:"parts",tag:"REPAIR PARTS",symbol:"▯",desc:"Screen availability depends on the exact make and model.",price:"Price on enquiry"},
-  {id:"batteries",name:"Phone batteries",category:"parts",tag:"REPAIR PARTS",symbol:"▰",desc:"Ask about compatible battery options for your device.",price:"Price on enquiry"},
-  {id:"accessories",name:"Other phone accessories",category:"accessories",tag:"ACCESSORIES",symbol:"✧",desc:"Contact us with the accessory you are looking for.",price:"Price on enquiry"}
+  {id:"hp-laptop",name:"HP laptops",category:"laptops",tag:"COMPUTERS",desc:"Ask about available HP laptop models, specifications and condition.",price:"Price on enquiry",image:"hp-laptop"},
+  {id:"hp-3rd-gen",name:"HP 3rd Gen computer",category:"laptops",tag:"COMPUTERS",desc:"HP 3rd generation computer.",price:"R1,000",image:"hp-laptop"},
+  {id:"dynabook-i3-10th",name:"Dynabook Core i3 10th Gen",category:"laptops",tag:"LAPTOPS",desc:"Dynabook laptop with Intel Core i3 10th generation processor.",price:"R2,300",image:"hp-laptop"},
+  {id:"lenovo-i3-6th",name:"Lenovo Core i3 6th Gen",category:"laptops",tag:"LAPTOPS",desc:"Lenovo laptop with Intel Core i3 6th generation processor.",price:"R1,100",image:"hp-laptop"},
+  {id:"flatbox-i3-4th",name:"Core i3 4th Gen Flat Box",category:"laptops",tag:"DESKTOP COMPUTERS",desc:"Flat-box desktop computer with Intel Core i3 4th generation processor.",price:"R850",image:"desktop"},
+  {id:"desktop",name:"Desktop computers",category:"laptops",tag:"COMPUTERS",desc:"Enquire about desktop computers and suitable setups.",price:"Price on enquiry",image:"desktop"},
+  {id:"iphone",name:"iPhones",category:"phones",tag:"SMARTPHONES",desc:"Available iPhone models; exact model, storage and condition confirmed before purchase.",price:"From R1,500",image:"iphone"},
+  {id:"samsung",name:"Android phones — Samsung A-series and more",category:"phones",tag:"SMARTPHONES",desc:"Ask about available Android models, specifications and condition.",price:"From R1,900",image:"android"},
+  {id:"smartwatch",name:"Smartwatches",category:"smart",tag:"SMART TECH",desc:"Ask about smartwatch styles, features and compatibility.",price:"Price on enquiry",image:"smartwatch"},
+  {id:"monitor-19-samsung",name:"Samsung 19-inch Monitor",category:"monitors",tag:"MONITORS",desc:"Samsung 19-inch computer monitor.",price:"R170–R270",image:"monitor"},
+  {id:"processor-i5-12th",name:"Intel Core i5 12th Gen Processor",category:"processors",tag:"PROCESSORS",desc:"Intel Core i5 12th generation processor.",price:"R2,500",image:"processor"},
+  {id:"tv-32-plasma",name:"32-inch Plasma TV",category:"tvs",tag:"TELEVISIONS",desc:"32-inch plasma television (non-Smart).",price:"R1,500",image:"television"},
+  {id:"tv-32-smart",name:"32-inch Smart TV",category:"tvs",tag:"SMART TVS",desc:"32-inch Smart television.",price:"R1,800",image:"television"},
+  {id:"tv-40-plasma",name:"40-inch Plasma TV",category:"tvs",tag:"TELEVISIONS",desc:"40-inch plasma television (non-Smart).",price:"R2,100",image:"television"},
+  {id:"tv-40-smart",name:"40-inch Smart TV",category:"tvs",tag:"SMART TVS",desc:"40-inch Smart television.",price:"R2,600",image:"television"},
+  {id:"tv-remote",name:"Plasma TV Remote",category:"accessories",tag:"TV ACCESSORIES",desc:"Remote control for plasma televisions. Confirm compatibility before purchase.",price:"R50",image:"tv-remote"},
+  {id:"android-cable",name:"Charging cable",category:"accessories",tag:"ACCESSORIES",desc:"Standard charging cable; confirm connector compatibility.",price:"R30",image:"cable"},
+  {id:"android-fast-cable",name:"Fast charging cable",category:"accessories",tag:"ACCESSORIES",desc:"Fast charging cable; confirm connector compatibility.",price:"R70",image:"cable"},
+  {id:"iphone-cable",name:"iPhone charging cable",category:"accessories",tag:"ACCESSORIES",desc:"Standard iPhone charging cable; confirm connector compatibility.",price:"R30",image:"cable"},
+  {id:"iphone-fast-cable",name:"iPhone fast charging cable",category:"accessories",tag:"ACCESSORIES",desc:"Fast charging cable; confirm connector compatibility.",price:"R70",image:"cable"},
+  {id:"android-pouch",name:"Android phone pouch",category:"accessories",tag:"PROTECTION",desc:"Share your phone model so we can check the right fit.",price:"R50",image:"pouch"},
+  {id:"iphone-pouch",name:"iPhone pouch",category:"accessories",tag:"PROTECTION",desc:"Share your iPhone model so we can check the right fit.",price:"R80",image:"pouch"},
+  {id:"protectors",name:"Screen protectors",category:"accessories",tag:"PROTECTION",desc:"Ask about screen protection for your phone model.",price:"R50",image:"screen-protector"},
+  {id:"sim-trays",name:"SIM trays",category:"parts",tag:"REPAIR PARTS",desc:"Send your exact phone model for a parts enquiry.",price:"R50",image:"sim-tray"},
+  {id:"screens",name:"Phone screens",category:"parts",tag:"REPAIR PARTS",desc:"Screen availability depends on the exact make and model.",price:"Price on enquiry",image:"replacement-screen"},
+  {id:"batteries",name:"Phone batteries",category:"parts",tag:"REPAIR PARTS",desc:"Ask about compatible battery options for your device.",price:"Android from R100; iPhone from R250",image:"battery"},
+  {id:"glue-paste",name:"Phone repair glue paste",category:"parts",tag:"REPAIR SUPPLIES",desc:"Adhesive paste for suitable device repair work.",price:"R20",image:"repair-tools"},
+  {id:"other-accessories",name:"Other phone accessories",category:"accessories",tag:"ACCESSORIES",desc:"Contact us with the accessory you are looking for.",price:"Price on enquiry",image:"cable"},
+  {id:"earpods",name:"Earpods",category:"accessories",tag:"AUDIO",desc:"Wired earphones; enquire about connector compatibility.",price:"R70",image:"smartwatch"},
+  {id:"charger-adapter",name:"Charger adapter",category:"accessories",tag:"CHARGING",desc:"Wall charger adapter.",price:"R50",image:"cable"},
+  {id:"laptop-charger",name:"Laptop charger",category:"accessories",tag:"COMPUTER ACCESSORIES",desc:"Confirm laptop make, model and charger connector before purchase.",price:"R250",image:"hp-laptop"},
+  {id:"tripod",name:"Tripod",category:"smart",tag:"PHONE ACCESSORIES",desc:"Tripod stand for compatible phones and devices.",price:"R100",image:"smartwatch"},
+  {id:"power-bank",name:"Power bank",category:"accessories",tag:"CHARGING",desc:"Power banks in different capacities; confirm available model.",price:"R100–R300",image:"battery"}
 ];
 let activeCategory="all";
 let cart=[];
@@ -53,9 +63,14 @@ function renderProducts(){
  visible.forEach(p=>{
   const card=document.createElement("article");card.className="product-card";
   const art=document.createElement("div");art.className="product-art";
-  art.innerHTML = productIllustration(p.category, p.id);
-  art.setAttribute("role","img");
-  art.setAttribute("aria-label", `${p.name} product illustration`);
+  const photo=document.createElement("img");
+  photo.className="product-photo";
+  photo.src=`images/products/${p.image || "repair-tools"}.webp`;
+  photo.alt=`${p.name} product photo example`;
+  photo.loading="lazy";
+  art.append(photo);
+  art.setAttribute("role","group");
+  art.setAttribute("aria-label", `${p.name} product image`);
   const info=document.createElement("div");info.className="product-info";
   const tag=document.createElement("span");tag.className="product-tag";tag.textContent=p.tag;
   const title=document.createElement("h3");title.textContent=p.name;
@@ -102,6 +117,11 @@ search.addEventListener("input",renderProducts);
 document.getElementById("repair-form").addEventListener("submit",e=>{
  e.preventDefault();const data=new FormData(e.currentTarget);
  const msg=`Hello Bakoena Tech & Repairs. I would like a repair enquiry.\nName: ${data.get("name")}\nDevice: ${data.get("device")}\nIssue: ${data.get("issue")}\n\nPlease advise on the next step and an estimated quote.`;
+ window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+});
+document.getElementById("feedback-form").addEventListener("submit",e=>{
+ e.preventDefault();const data=new FormData(e.currentTarget);
+ const msg=`Hello Bakoena Tech & Repairs. I would like to share feedback.\nName: ${data.get("feedback-name")}\nService/product: ${data.get("feedback-topic")}\nRating: ${data.get("rating")}\nFeedback: ${data.get("feedback-message")}\nPermission to share this feedback publicly: ${data.get("permission") || "No"}`;
  window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
 });
 document.getElementById("year").textContent=new Date().getFullYear();
