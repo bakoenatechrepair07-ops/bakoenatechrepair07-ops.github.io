@@ -32,3 +32,19 @@ TEST BEFORE ANNOUNCING
 - Add several products to the cart; change quantities; remove items.
 - Test WhatsApp checkout and repair enquiry. Check the prefilled message before sending.
 - Test the email link and menu.
+
+
+NEW PRODUCTS AND PRICES ADDED
+- Samsung 19-inch monitor: R170–R270 (range supplied; confirm exact price/model)
+- Plasma TV remote: R50
+- HP 3rd Gen: R1,000
+- Dynabook Core i3 10th Gen: R2,300
+- Lenovo Core i3 6th Gen: R1,100
+- Core i3 4th Gen flat-box desktop: R850
+- Intel Core i5 12th Gen processor: R2,500
+- 32-inch Plasma TV: R1,500
+- 32-inch Smart TV: R1,800
+- 40-inch Plasma TV: R2,100
+- 40-inch Smart TV: R2,600
+
+The monitor range is displayed as supplied. Check whether R170–R270 is correct before advertising.

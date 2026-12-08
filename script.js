@@ -1,17 +1,28 @@
 const PHONE = "27682796195";
 const products = [
-  {id:"hp-laptop",name:"HP laptops",category:"laptops",tag:"COMPUTERS",symbol:"▰",desc:"Ask about available HP laptop models, specifications and condition."},
-  {id:"desktop",name:"Desktop computers",category:"laptops",tag:"COMPUTERS",symbol:"▣",desc:"Enquire about desktop computers and suitable setups."},
-  {id:"iphone",name:"iPhones",category:"phones",tag:"SMARTPHONES",symbol:"▯",desc:"Ask about available iPhone models, storage and condition."},
-  {id:"samsung",name:"Samsung A-series",category:"phones",tag:"SMARTPHONES",symbol:"▯",desc:"Enquire about Samsung A-series models and availability."},
-  {id:"smartwatch",name:"Smartwatches",category:"smart",tag:"SMART TECH",symbol:"◷",desc:"Ask about smartwatch styles, features and compatibility."},
-  {id:"cables",name:"Charging cables",category:"accessories",tag:"ACCESSORIES",symbol:"〰",desc:"Tell us which connector you need: USB-C, Lightning or another type."},
-  {id:"pouches",name:"Phone pouches",category:"accessories",tag:"PROTECTION",symbol:"▱",desc:"Share your phone model so we can check the right fit."},
-  {id:"protectors",name:"Screen protectors",category:"accessories",tag:"PROTECTION",symbol:"◇",desc:"Ask about screen protection for your phone model."},
-  {id:"sim-trays",name:"SIM trays",category:"parts",tag:"REPAIR PARTS",symbol:"▤",desc:"Send your exact phone model for a parts enquiry."},
-  {id:"screens",name:"Phone screens",category:"parts",tag:"REPAIR PARTS",symbol:"▯",desc:"Screen availability depends on the exact make and model."},
-  {id:"batteries",name:"Phone batteries",category:"parts",tag:"REPAIR PARTS",symbol:"▰",desc:"Ask about compatible battery options for your device."},
-  {id:"accessories",name:"Other phone accessories",category:"accessories",tag:"ACCESSORIES",symbol:"✧",desc:"Contact us with the accessory you are looking for."}
+  {id:"hp-laptop",name:"HP laptops",category:"laptops",tag:"COMPUTERS",symbol:"▰",desc:"Ask about available HP laptop models, specifications and condition.",price:"From R1,000"},
+  {id:"hp-3rd-gen",name:"HP 3rd Gen",category:"laptops",tag:"LAPTOPS",symbol:"▰",desc:"HP 3rd generation computer.",price:"R1,000"},
+  {id:"dynabook-i3-10th",name:"Dynabook Core i3 10th Gen",category:"laptops",tag:"LAPTOPS",symbol:"▰",desc:"Dynabook laptop with Intel Core i3 10th generation processor.",price:"R2,300"},
+  {id:"lenovo-i3-6th",name:"Lenovo Core i3 6th Gen",category:"laptops",tag:"LAPTOPS",symbol:"▰",desc:"Lenovo laptop with Intel Core i3 6th generation processor.",price:"R1,100"},
+  {id:"flatbox-i3-4th",name:"Core i3 4th Gen Flat Box",category:"laptops",tag:"COMPUTERS",symbol:"▣",desc:"Flat-box desktop computer with Intel Core i3 4th generation processor.",price:"R850"},
+  {id:"desktop",name:"Desktop computers",category:"laptops",tag:"COMPUTERS",symbol:"▣",desc:"Enquire about desktop computers and suitable setups.",price:"Price on enquiry"},
+  {id:"iphone",name:"iPhones",category:"phones",tag:"SMARTPHONES",symbol:"▯",desc:"Ask about available iPhone models, storage and condition.",price:"Price on enquiry"},
+  {id:"samsung",name:"Samsung A-series",category:"phones",tag:"SMARTPHONES",symbol:"▯",desc:"Enquire about Samsung A-series models and availability.",price:"Price on enquiry"},
+  {id:"smartwatch",name:"Smartwatches",category:"smart",tag:"SMART TECH",symbol:"◷",desc:"Ask about smartwatch styles, features and compatibility.",price:"Price on enquiry"},
+  {id:"monitor-19-samsung",name:"Samsung 19-inch Monitor",category:"monitors",tag:"MONITORS",symbol:"▣",desc:"Samsung 19-inch computer monitor.",price:"R170–R270"},
+  {id:"processor-i5-12th",name:"Intel Core i5 12th Gen Processor",category:"processors",tag:"PROCESSORS",symbol:"▦",desc:"Intel Core i5 12th generation processor.",price:"R2,500"},
+  {id:"tv-32-plasma",name:"32-inch Plasma TV",category:"tvs",tag:"TELEVISIONS",symbol:"▣",desc:"32-inch plasma television (non-Smart).",price:"R1,500"},
+  {id:"tv-32-smart",name:"32-inch Smart TV",category:"tvs",tag:"SMART TVS",symbol:"▣",desc:"32-inch Smart television.",price:"R1,800"},
+  {id:"tv-40-plasma",name:"40-inch Plasma TV",category:"tvs",tag:"TELEVISIONS",symbol:"▣",desc:"40-inch plasma television (non-Smart).",price:"R2,100"},
+  {id:"tv-40-smart",name:"40-inch Smart TV",category:"tvs",tag:"SMART TVS",symbol:"▣",desc:"40-inch Smart television.",price:"R2,600"},
+  {id:"tv-remote",name:"Plasma TV Remote",category:"accessories",tag:"TV ACCESSORIES",symbol:"▤",desc:"Remote control for plasma televisions. Confirm compatibility before purchase.",price:"R50"},
+  {id:"cables",name:"Charging cables",category:"accessories",tag:"ACCESSORIES",symbol:"〰",desc:"Tell us which connector you need: USB-C, Lightning or another type.",price:"Price on enquiry"},
+  {id:"pouches",name:"Phone pouches",category:"accessories",tag:"PROTECTION",symbol:"▱",desc:"Share your phone model so we can check the right fit.",price:"Price on enquiry"},
+  {id:"protectors",name:"Screen protectors",category:"accessories",tag:"PROTECTION",symbol:"◇",desc:"Ask about screen protection for your phone model.",price:"Price on enquiry"},
+  {id:"sim-trays",name:"SIM trays",category:"parts",tag:"REPAIR PARTS",symbol:"▤",desc:"Send your exact phone model for a parts enquiry.",price:"Price on enquiry"},
+  {id:"screens",name:"Phone screens",category:"parts",tag:"REPAIR PARTS",symbol:"▯",desc:"Screen availability depends on the exact make and model.",price:"Price on enquiry"},
+  {id:"batteries",name:"Phone batteries",category:"parts",tag:"REPAIR PARTS",symbol:"▰",desc:"Ask about compatible battery options for your device.",price:"Price on enquiry"},
+  {id:"accessories",name:"Other phone accessories",category:"accessories",tag:"ACCESSORIES",symbol:"✧",desc:"Contact us with the accessory you are looking for.",price:"Price on enquiry"}
 ];
 let activeCategory="all";
 let cart=[];
@@ -31,7 +42,7 @@ function renderProducts(){
   const title=document.createElement("h3");title.textContent=p.name;
   const desc=document.createElement("p");desc.textContent=p.desc;
   const actions=document.createElement("div");actions.className="product-actions";
-  const hint=document.createElement("span");hint.className="price-hint";hint.textContent="Price on enquiry";
+  const hint=document.createElement("span");hint.className="price-hint";hint.textContent=p.price || "Price on enquiry";
   const add=document.createElement("button");add.className="add-cart";add.textContent="Add to enquiry +";add.addEventListener("click",()=>addToCart(p.id));
   actions.append(hint,add);info.append(tag,title,desc,actions);card.append(art,info);grid.append(card);
  });
