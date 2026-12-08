@@ -4,7 +4,7 @@ BAKOENA TECH & REPAIR WEBSITE
 FILES
 - index.html: website content
 - style.css: layout, colours and responsive design
-- script.js: mobile menu, product search/filter and feedback demo
+- script.js: mobile menu and product search/filter
 - logo.svg: original Bakoena Tech & Repair logo
 
 HOW TO USE
@@ -21,11 +21,14 @@ IMPORTANT BEFORE PUBLISHING
 - Check every product price and stock availability before publishing.
 
 CUSTOMER FEEDBACK
-The feedback form is included on the website and does not use WhatsApp.
-In this starter version, feedback is stored only in the visitor's own browser
-(local storage). It is NOT sent to the business and is NOT visible to other
-visitors. To collect feedback centrally, connect a form service or backend
-before relying on it for customer submissions.
+The feedback form is connected to FormSubmit and is configured to email
+submissions to Bakoenatechrepair07@gmail.com. On the first real submission,
+FormSubmit sends an activation email to that inbox. The business owner must
+open that email and click its confirmation/activation link before ongoing
+notifications are delivered. Check Spam/Junk if the activation email is not
+visible. FormSubmit processes the form submission; visitors may be redirected
+to its thank-you page after submitting.
+Service documentation: https://formsubmit.co/documentation
 
 PRICE NOTE
 Prices are displayed as supplied and are described as indicative. Confirm

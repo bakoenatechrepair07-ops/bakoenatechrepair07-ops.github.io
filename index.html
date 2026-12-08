@@ -133,13 +133,16 @@
     </section>
 
     <section class="section feedback-section" id="feedback">
-      <div class="feedback-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>Customer <span>feedback.</span></h2><p>Tell us about your experience or share an idea. This feedback form is part of the website and does not use WhatsApp.</p><div class="feedback-note">Website form preview: feedback is currently saved only in this browser. To receive feedback from all visitors, connect a form service or website backend before publishing.</div></div>
-      <form id="feedbackForm" class="feedback-form">
+      <div class="feedback-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>Customer <span>feedback.</span></h2><p>Tell us about your experience or share an idea. Your feedback is sent directly to Bakoena Tech & Repair by email. No WhatsApp is required.</p><div class="feedback-note">Your feedback is sent to our business email. Please do not include passwords, banking details or other private information.</div></div>
+      <form id="feedbackForm" class="feedback-form"
+        action="https://formsubmit.co/Bakoenatechrepair07@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New customer feedback - Bakoena Tech & Repair">
+        <input type="hidden" name="_template" value="table">
         <label for="feedbackName">Your name</label><input id="feedbackName" name="name" required maxlength="70" placeholder="Enter your name">
+        <label for="feedbackEmail">Your email (optional, if you would like us to reply)</label><input id="feedbackEmail" name="email" type="email" maxlength="120" placeholder="you@example.com">
         <label for="feedbackRating">How was your experience?</label><select id="feedbackRating" name="rating" required><option value="">Choose a rating</option><option>Excellent</option><option>Good</option><option>Average</option><option>Needs improvement</option></select>
         <label for="feedbackMessage">Your feedback</label><textarea id="feedbackMessage" name="message" required maxlength="1000" rows="4" placeholder="Write your feedback or suggestion..."></textarea>
-        <button class="button button-primary" type="submit">Submit feedback</button><p class="form-status" id="feedbackStatus" role="status"></p>
-        <div class="published-feedback" id="publishedFeedback" aria-live="polite"></div>
+        <button class="button button-primary" type="submit">Send feedback</button><p class="form-status" id="feedbackStatus" role="status">Your feedback will be emailed to our business inbox.</p>
       </form>
     </section>
 
