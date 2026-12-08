@@ -1,17 +1,25 @@
-BAKOENA TECH & REPAIR — WEBSITE WITH SHOPPING CART AND CUSTOMER REVIEWS
+BAKOENA TECH & REPAIRS — WEBSITE UPGRADE
 
 Files:
 - index.html
 - style.css
 - script.js
-- README.txt
 
-To update your GitHub Pages website:
-1. Extract this ZIP file on your phone.
-2. Open your GitHub repository.
-3. Upload and replace index.html, style.css and script.js in the main/root folder.
-4. Commit the changes.
+PUBLISHING:
+1. Open your GitHub repository:
+   https://github.com/bakoenatechrepair07-ops/bakoenatechrepair07-ops.github.io
+2. Download or keep a backup of the current website files first.
+3. Upload these three files into the main/root folder of the repository.
+4. Replace the existing files with the same names.
+5. Commit the changes to the main branch.
+6. Allow GitHub Pages a few minutes to publish the update.
 
-The customer review form sends feedback to the business WhatsApp number. The customer must press Send in WhatsApp. Reviews are not automatically published publicly. Ask customers for permission before displaying their names or feedback on the website.
+Your website address remains:
+https://bakoenatechrepair07-ops.github.io/
 
-The shopping cart and WhatsApp checkout remain included. The cart is stored in each visitor's browser. This website does not process card payments or store orders in a central database.
+IMPORTANT:
+- WhatsApp contact currently uses 068 279 6195.
+- Email currently uses nnmakosha95@gmail.com.
+- Location is described generally as KwaThema, Gauteng, South Africa to avoid publishing an unverified street spelling.
+- Product availability and repair prices are confirmed by WhatsApp enquiry; no unconfirmed stock or prices are promised.
+- The Internet Café is described as a future expansion project, not as a service confirmed to be open.
