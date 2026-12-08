@@ -4,3 +4,11 @@
 @media(max-width:950px){.nav{gap:14px;font-size:11px}.hero{padding-left:6vw;padding-right:6vw}.product-grid{grid-template-columns:repeat(3,1fr)}.service-grid{grid-template-columns:repeat(2,1fr)}.section{padding:80px 6vw}.about-grid{gap:35px}.contact-section{gap:40px;padding:70px 6vw}}
 @media(max-width:700px){.site-header{height:70px;padding:0 20px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#101827;padding:18px 24px 25px;flex-direction:column;align-items:stretch;gap:17px}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{grid-template-columns:1fr;padding:70px 7vw 35px}.hero-art{height:300px;margin-top:10px;transform:scale(.88)}h1{font-size:47px}.trust-strip{grid-template-columns:1fr 1fr;padding:23px 7vw}.trust-strip div{padding:8px 10px;border:0}.section{padding:70px 7vw}.about-grid,.feedback-section,.contact-section{grid-template-columns:1fr;gap:35px}.purpose-cards{gap:10px}.info-card{padding:17px}.product-grid{grid-template-columns:repeat(2,1fr);gap:10px}.product-card{padding:15px;min-height:180px}.product-tools{flex-direction:column}.service-grid{grid-template-columns:1fr 1fr}.growth-band{margin:0 5vw 25px;padding:30px;gap:10px}.growth-band h2{font-size:25px}.growth-mark{font-size:48px}.partner-grid{grid-template-columns:1fr}.contact-panel{padding:25px}.footer{padding:24px 7vw;flex-wrap:wrap;gap:15px}.footer p{order:3;width:100%}}
 @media(max-width:390px){.product-grid,.service-grid{grid-template-columns:1fr}.purpose-cards{grid-template-columns:1fr}.hero h1{font-size:40px}}
+
+
+.testimonials-section{background:#f7f8fb}
+.testimonial-empty{max-width:760px;margin:38px auto 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:42px;text-align:center;box-shadow:0 16px 40px #1d355708}
+.testimonial-quote-mark{font:700 76px/1 'Space Grotesk';color:var(--cyan);height:55px}
+.testimonial-empty h3{font-size:23px;margin:12px 0 8px}
+.testimonial-empty p{max-width:570px;margin:0 auto 22px;color:var(--muted);font-size:13px}
+.testimonial-privacy{text-align:center;max-width:680px;margin:17px auto 0;color:var(--muted);font-size:11px}

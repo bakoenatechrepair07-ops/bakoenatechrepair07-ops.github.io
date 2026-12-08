@@ -33,3 +33,11 @@ Service documentation: https://formsubmit.co/documentation
 PRICE NOTE
 Prices are displayed as supplied and are described as indicative. Confirm
 availability, model compatibility and final prices with the business.
+
+
+CUSTOMER TESTIMONIALS
+A testimonials section has been added to the website. It currently invites
+customers to submit feedback; it does not automatically publish private form
+submissions. Add only genuine customer comments after checking the wording and
+getting the customer's permission to publish their name/comment. Do not use
+the business owner's own feedback as a customer testimonial.
