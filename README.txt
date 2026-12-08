@@ -41,3 +41,14 @@ customers to submit feedback; it does not automatically publish private form
 submissions. Add only genuine customer comments after checking the wording and
 getting the customer's permission to publish their name/comment. Do not use
 the business owner's own feedback as a customer testimonial.
+
+
+OPTIONAL REVIEW-PUBLICATION CONSENT
+The feedback form includes an unchecked, optional checkbox asking permission
+to publish the submitted feedback and the name entered by the customer.
+If unchecked, the feedback is still submitted privately to the business email.
+If checked, the permission choice is included in the FormSubmit email.
+This does not automatically publish reviews on the website. The business
+should review each submission, verify it is genuine, and manually add only
+approved reviews for which permission was granted. Customers can contact the
+business to withdraw permission for future display.

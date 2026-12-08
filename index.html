@@ -158,6 +158,12 @@
         <label for="feedbackEmail">Your email (optional, if you would like us to reply)</label><input id="feedbackEmail" name="email" type="email" maxlength="120" placeholder="you@example.com">
         <label for="feedbackRating">How was your experience?</label><select id="feedbackRating" name="rating" required><option value="">Choose a rating</option><option>Excellent</option><option>Good</option><option>Average</option><option>Needs improvement</option></select>
         <label for="feedbackMessage">Your feedback</label><textarea id="feedbackMessage" name="message" required maxlength="1000" rows="4" placeholder="Write your feedback or suggestion..."></textarea>
+        <div class="consent-box">
+          <label class="consent-label" for="publishPermission">
+            <input id="publishPermission" name="permission_to_publish" type="checkbox" value="YES — I give Bakoena Tech & Repair permission to publish my feedback and the name I provided on its website.">
+            <span><strong>Allow my review to appear on the website (optional)</strong><small>I give Bakoena Tech & Repair permission to publish my feedback and the name I provided on its website. I understand that my feedback will still be sent privately if I leave this box unticked.</small></span>
+          </label>
+        </div>
         <button class="button button-primary" type="submit">Send feedback</button><p class="form-status" id="feedbackStatus" role="status">Your feedback will be emailed to our business inbox.</p>
       </form>
     </section>
