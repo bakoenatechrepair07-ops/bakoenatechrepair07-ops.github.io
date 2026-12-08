@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
 <header class="header"><a class="brand" href="#home"><b>B</b><span><strong>BAKOENA</strong><small>TECH & REPAIR</small></span></a>
-<button class="menu" aria-label="Toggle menu">☰</button><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#products">Products</a><a href="#training">Training</a><a href="#about">About</a><a class="navbtn" href="#contact">Contact</a></nav></header>
+<button class="menu" aria-label="Toggle menu">☰</button><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#products">Products</a><a href="#training">Training</a><a href="#about">About</a><a href="#contact">Contact</a><button class="cart-nav" id="open-cart" type="button">Cart <span id="cart-count">0</span></button></nav></header>
 <main>
 <section class="hero" id="home"><div><label>LOCAL TECHNOLOGY SERVICES · KWATHEMA</label><h1>Bringing your technology <em>back to life.</em></h1>
 <p>Affordable technology support, device repairs and everyday tech essentials — with customer care at the heart of what we do.</p>
@@ -39,15 +39,15 @@
 <a class="btn green" target="_blank" rel="noopener" href="https://wa.me/27682796195?text=Hello%20Bakoena%20Tech%20%26%20Repair%2C%20please%20help%20me%20with%20a%20price%20enquiry.">Ask about a price on WhatsApp ↗</a>
 </section>
 
-<section class="section shop" id="products"><label>PRODUCT ENQUIRIES</label><h2>Everyday tech essentials.</h2><p class="intro">Browse our product categories and message us to check stock, models and availability.</p><div class="grid three">
-<article class="product"><div class="product-art">〰</div><div class="product-info"><small>ACCESSORIES</small><h3>Charging cables</h3><p class="product-price">R30</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20am%20interested%20in%20charging%20cables%20for%20R30.">Enquire on WhatsApp ↗</a></div></article>
+<section class="section shop" id="products"><label>PRODUCT ENQUIRIES</label><h2>Everyday tech essentials.</h2><p class="intro">Browse our product categories, add priced items to your cart, or message us to check stock and availability.</p><button class="add-cart cart-inline" id="open-cart-inline" type="button">View shopping cart (<span id="cart-count-inline">0</span>)</button><div class="grid three">
+<article class="product"><div class="product-art">〰</div><div class="product-info"><small>ACCESSORIES</small><h3>Charging cables</h3><p class="product-price">R30</p><button class="add-cart" data-name="Charging cables" data-price="30">Add to cart</button></div></article>
 <article class="product"><div class="product-art">▰</div><div class="product-info"><small>ACCESSORIES</small><h3>Phone chargers</h3><p>Check available charger types and stock.</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20am%20interested%20in%20phone%20chargers.">Enquire on WhatsApp ↗</a></div></article>
-<article class="product"><div class="product-art">▱</div><div class="product-info"><small>PROTECTION</small><h3>Screen protectors</h3><p class="product-price">R50</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20need%20a%20screen%20protector%20for%20R50.">Enquire on WhatsApp ↗</a></div></article>
+<article class="product"><div class="product-art">▱</div><div class="product-info"><small>PROTECTION</small><h3>Screen protectors</h3><p class="product-price">R50</p><button class="add-cart" data-name="Screen protectors" data-price="50">Add to cart</button></div></article>
 <article class="product"><div class="product-art">ϟ</div><div class="product-info"><small>POWER</small><h3>Power banks</h3><p>Ask about available capacity and options.</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20am%20interested%20in%20a%20power%20bank.">Enquire on WhatsApp ↗</a></div></article>
 <article class="product"><div class="product-art">▣</div><div class="product-info"><small>REPAIR PARTS</small><h3>LCD screens</h3><p>Send your device model for a parts enquiry.</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20need%20an%20LCD%20screen.">Enquire on WhatsApp ↗</a></div></article>
 <article class="product"><div class="product-art">◷</div><div class="product-info"><small>SMART TECH</small><h3>Smart watches</h3><p>Ask about current styles and availability.</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20am%20interested%20in%20smart%20watches.">Enquire on WhatsApp ↗</a></div></article>
-<article class="product"><div class="product-art">▱</div><div class="product-info"><small>ACCESSORIES</small><h3>Phone pouches</h3><p class="product-price">R50</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20am%20interested%20in%20phone%20pouches%20for%20R50.">Enquire on WhatsApp ↗</a></div></article>
-<article class="product"><div class="product-art">◈</div><div class="product-info"><small>PHONE PARTS</small><h3>SIM trays</h3><p class="product-price">R40</p><a target="_blank" rel="noopener" href="https://wa.me/27682796195?text=I%20need%20a%20SIM%20tray%20for%20R40.">Enquire on WhatsApp ↗</a></div></article>
+<article class="product"><div class="product-art">▱</div><div class="product-info"><small>ACCESSORIES</small><h3>Phone pouches</h3><p class="product-price">R50</p><button class="add-cart" data-name="Phone pouches" data-price="50">Add to cart</button></div></article>
+<article class="product"><div class="product-art">◈</div><div class="product-info"><small>PHONE PARTS</small><h3>SIM trays</h3><p class="product-price">R40</p><button class="add-cart" data-name="SIM trays" data-price="40">Add to cart</button></div></article>
 </div><p class="small">Product models and availability are confirmed directly with customers before an order is finalised.</p></section>
 
 <section class="section" id="training"><div class="training"><div class="orb">✧</div><div><label>LEARN WITH BAKOENA</label><h2>Build practical device-repair skills.</h2><p>Interested in learning how to repair devices? Enquire about paid training and mentorship opportunities to grow your practical technology skills.</p><ul><li>Practical learning enquiries</li><li>Mentorship information</li><li>Supplier information may be shared with learners</li></ul><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/27682796195?text=Hello%2C%20I%20would%20like%20information%20about%20paid%20device%20repair%20training%20and%20mentorship.">Enquire about training ↗</a><small>Fees, programme details, dates and availability will be confirmed before enrolment.</small></div></div></section>
@@ -55,4 +55,15 @@
 <section class="contact" id="contact"><div><label>LET'S TALK</label><h2>How can we help you today?</h2><p>Message us about a repair, product, training opportunity or general enquiry.</p></div><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/27682796195?text=Hello%20Bakoena%20Tech%20%26%20Repair%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Start a WhatsApp chat ↗</a></section>
 </main><footer><div class="brand"><b>B</b><span><strong>BAKOENA TECH & REPAIR</strong><small>Bringing Technology Back to Life.</small></span></div>
 <div class="details"><a href="tel:+27682796195">068 279 6195</a><a href="mailto:Bakoenatechrepair@gmail.com">Bakoenatechrepair@gmail.com</a><span>97 Tshetlo Street, Vergenoeg, KwaThema, 1575</span></div><div class="bottom">© <span id="year"></span> Bakoena Tech & Repair. All rights reserved.</div></footer>
+
+<div class="cart-overlay" id="cart-overlay" aria-hidden="true">
+  <section class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="cart-head"><div><small>BAKOENA TECH & REPAIR</small><h2 id="cart-title">Your shopping cart</h2></div><button id="close-cart" class="close-cart" aria-label="Close cart">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="cart-empty">Your cart is empty. Add a product to get started.</p></div>
+    <div class="cart-summary"><div><span>Subtotal</span><strong id="cart-total">R0</strong></div><p>Delivery or collection arrangements and stock will be confirmed on WhatsApp.</p>
+      <button id="checkout-whatsapp" class="btn green checkout-btn" type="button" disabled>Checkout on WhatsApp ↗</button>
+      <button id="continue-shopping" class="continue-btn" type="button">Continue shopping</button>
+    </div>
+  </section>
+</div>
 <a class="whatsapp" href="https://wa.me/27682796195" target="_blank" rel="noopener" aria-label="WhatsApp">☏</a><script src="script.js"></script></body></html>

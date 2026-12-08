@@ -1,15 +1,12 @@
-BAKOENA TECH & REPAIR — WEBSITE PRICE UPDATE
+BAKOENA TECH & REPAIR — SHOPPING CART UPDATE
 
-Files:
-- index.html
-- style.css
-- script.js
-- README.txt
+Upload index.html, style.css and script.js to the ROOT of your GitHub Pages repository and confirm replacement of the existing files. README.txt is optional.
 
-Upload the three website files (index.html, style.css, script.js) to the ROOT of your GitHub Pages repository.
-When GitHub asks to replace index.html and style.css, confirm replacement. Do not upload them into a new folder.
-README.txt is just an instruction file and is optional.
+The cart lets customers add products with confirmed prices, adjust quantities, see a subtotal, and send the order to the business WhatsApp number (068 279 6195).
 
-The existing branded illustration/icon artwork has been retained; no customer-supplied photos were available.
-Prices shown are the prices supplied by the business owner. Confirm device model, stock and final repair quote with the customer.
-Software/bypass-related services are described as available only for devices the customer owns or is authorised to service.
+Important limitations:
+- The cart is stored in the customer's browser; it is not a central order database.
+- WhatsApp checkout sends an enquiry/order message. It does not charge the customer.
+- No card or EFT payment gateway is connected yet.
+- Delivery/collection and stock must be confirmed directly.
+- Products without confirmed prices remain WhatsApp enquiry items.
