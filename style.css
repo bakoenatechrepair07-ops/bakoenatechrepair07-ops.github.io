@@ -2,3 +2,25 @@
 @media(max-width:1050px){.nav{gap:11px;font-size:11px}.section{padding-left:6vw;padding-right:6vw}.service-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.header{height:72px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#071a33;padding:14px 24px 22px;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a,.nav .cart-open{padding:12px 4px;border-bottom:1px solid #ffffff18;font-size:14px;text-align:left}.nav .nav-contact{padding:11px 14px;margin:10px 0;text-align:center}.nav .cart-open{border:1px solid #ffffff44;padding:10px}.hero{grid-template-columns:1fr;padding:62px 23px 35px;gap:12px}.hero h1{font-size:47px}.hero-copy>p{font-size:15px}.hero-art{height:290px;transform:scale(.85);margin:-5px -20px}.proof-strip{padding:18px 4%;gap:8px}.proof-strip b{font-size:11px}.proof-strip small{font-size:9px}.section{padding:65px 22px}.product-grid{grid-template-columns:repeat(2,1fr)}.repair-section,.workshop-section,.cafe-section{grid-template-columns:1fr}.workshop-art{min-height:270px}.cafe-illustration{min-height:260px}.about-section{grid-template-columns:1fr;gap:30px}.about-logo{width:110px;height:110px;font-size:62px}.support-panel{grid-template-columns:1fr;padding:28px}.support-stamp{max-width:280px;width:100%;margin:auto}.contact-section{align-items:flex-start;flex-direction:column}.contact-links{width:100%}}
 @media(max-width:480px){.hero h1{font-size:41px}.hero-points{gap:8px;font-size:10px}.proof-strip{grid-template-columns:1fr}.proof-strip div{border-right:0;border-bottom:1px solid #e8edf5;padding:9px}.service-grid,.product-grid{grid-template-columns:1fr}.section{padding:58px 20px}.hero-art{transform:scale(.77);margin-left:-35px;margin-right:-35px}.cafe-list{grid-template-columns:1fr}.contact-links .btn{width:100%}.cart-drawer{padding:18px}}
+
+/* Product photos and new learning/supplier sections */
+.catalogue-showcase{max-width:1100px;margin:0 auto 28px;border-radius:16px;overflow:hidden;border:1px solid #ffffff24;box-shadow:0 18px 45px #0004}
+.catalogue-showcase img{display:block;width:100%;height:auto;max-height:390px;object-fit:cover}
+.product-art{overflow:hidden}
+.product-illustration{position:relative;z-index:1;width:min(88%,245px);height:128px;filter:drop-shadow(0 10px 10px #06152a66)}
+.training-section,.supplier-section{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.training-section{background:#edf3fb}
+.training-visual,.supplier-visual{min-height:310px;border-radius:20px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#2e6aa6,#0b2545 72%)}
+.training-screen{width:72%;height:175px;border:8px solid #c7d7e9;border-radius:12px;background:linear-gradient(145deg,#0e3159,#071a33);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 35px #06152a66}
+.training-screen span{font:800 60px Manrope;color:#fff}.training-screen small{font-size:9px;letter-spacing:2px;color:#9fc5f5}
+.training-tools{position:absolute;bottom:35px;display:flex;gap:15px}.training-tools i{font-style:normal;background:#fff;color:#236fc8;border-radius:10px;width:42px;height:42px;display:grid;place-items:center;font-size:22px;box-shadow:0 8px 20px #06152a44}
+.training-copy h2,.supplier-copy h2{font-size:clamp(30px,3.5vw,43px);line-height:1.16;letter-spacing:-1.3px;margin:12px 0}
+.training-copy>p,.supplier-copy>p{color:#6d7b90}
+.supplier-section{background:white}
+.supplier-tags{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.supplier-tags span{background:#edf4ff;color:#245b9e;border:1px solid #dce9fa;border-radius:20px;padding:8px 12px;font-size:11px;font-weight:700}
+.supply-box{width:210px;height:155px;background:linear-gradient(145deg,#fff,#cbd9ea);border-radius:14px;box-shadow:0 20px 35px #06152a66;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-5deg);z-index:1;color:#12345a}
+.supply-box b{font:800 25px Manrope;letter-spacing:2px}.supply-box span{font-size:10px;letter-spacing:3px}.supply-box strong{font-size:28px;color:#2d7df4}
+.supply-orbit{position:absolute;width:270px;height:270px;border:1px solid #a8d0ff55;border-radius:50%}
+.supply-chip{position:absolute;background:#2d7df4;color:white;padding:8px 12px;border-radius:8px;font-size:10px;font-weight:800;letter-spacing:1px;box-shadow:0 8px 20px #06152a44}
+.chip-one{top:48px;left:12%}.chip-two{right:10%;top:115px}.chip-three{bottom:40px;left:20%}
+@media(max-width:760px){.training-section,.supplier-section{grid-template-columns:1fr;gap:30px}.training-visual,.supplier-visual{min-height:250px}.catalogue-showcase img{min-height:180px;object-fit:cover}.product-illustration{height:115px}}

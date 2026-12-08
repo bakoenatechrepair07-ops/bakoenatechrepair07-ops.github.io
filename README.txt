@@ -48,3 +48,12 @@ NEW PRODUCTS AND PRICES ADDED
 - 40-inch Smart TV: R2,600
 
 The monitor range is displayed as supplied. Check whether R170–R270 is correct before advertising.
+
+
+LATEST UPDATE:
+- Product cards now display category-specific product illustrations.
+- The catalogue includes a product showcase image stored in images/electronics-showcase.png.
+- Added Repair Training Classes section with WhatsApp enquiries.
+- Added Become a Supplier section with WhatsApp supplier enquiries.
+- Added Training and Suppliers navigation links.
+- Product images are illustrative; confirm exact model, stock and condition with the business.

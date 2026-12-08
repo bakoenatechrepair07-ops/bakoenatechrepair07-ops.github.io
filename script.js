@@ -28,6 +28,23 @@ let activeCategory="all";
 let cart=[];
 const grid=document.getElementById("product-grid");
 const search=document.getElementById("product-search");
+
+function productIllustration(category, id){
+ const laptop = `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><rect x="48" y="12" width="144" height="91" rx="8" fill="#dce9f8" stroke="#6f91b9" stroke-width="5"/><rect x="56" y="20" width="128" height="75" rx="3" fill="url(#screenBlue)"/><path d="M25 108h190l-14 10H39z" fill="#aebed2"/><path d="M25 108h190" stroke="#eaf3ff" stroke-width="3"/><defs><linearGradient id="screenBlue" x2="1" y2="1"><stop stop-color="#63b6ff"/><stop offset="1" stop-color="#143a70"/></linearGradient></defs></svg>`;
+ const monitor = `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><rect x="35" y="8" width="170" height="94" rx="7" fill="#cbd9e9" stroke="#7894b5" stroke-width="5"/><rect x="43" y="16" width="154" height="78" rx="3" fill="#123c70"/><path d="M44 78q42-54 75-18t78-28v62H44z" fill="#4c9bea"/><path d="M110 103v13m-28 3h56" stroke="#d7e5f5" stroke-width="7" stroke-linecap="round"/></svg>`;
+ const tv = `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><rect x="23" y="7" width="194" height="104" rx="7" fill="#cbd8e8" stroke="#7792b2" stroke-width="5"/><rect x="31" y="15" width="178" height="88" rx="3" fill="#102f58"/><circle cx="155" cy="49" r="28" fill="#f7a64b"/><path d="M32 85l52-40 36 33 28-21 60 43H32z" fill="#438ed6"/><path d="M100 112h40" stroke="#dce8f6" stroke-width="5" stroke-linecap="round"/></svg>`;
+ const remote = `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><g transform="rotate(18 120 65)"><rect x="93" y="4" width="54" height="122" rx="17" fill="#dce6f3" stroke="#829bb8" stroke-width="4"/><circle cx="120" cy="24" r="7" fill="#2e7df3"/><circle cx="108" cy="44" r="5" fill="#8aa0bb"/><circle cx="132" cy="44" r="5" fill="#8aa0bb"/><circle cx="120" cy="61" r="7" fill="#8aa0bb"/><g fill="#6f87a5"><circle cx="108" cy="79" r="4"/><circle cx="132" cy="79" r="4"/><circle cx="108" cy="94" r="4"/><circle cx="132" cy="94" r="4"/></g></g></svg>`;
+ const chip = `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><g transform="translate(65 8)"><rect x="22" y="14" width="100" height="92" rx="9" fill="#c5d3e3" stroke="#7b96b6" stroke-width="5"/><rect x="39" y="31" width="66" height="58" rx="5" fill="#24466e"/><text x="72" y="67" text-anchor="middle" font-size="16" font-weight="bold" fill="#d8eaff">CORE</text><path d="M10 27h12m-12 20h12m-12 20h12m-12 20h12m100-60h12m-12 20h12m-12 20h12m-12 20h12M42 2v12m25-12v12m25-12v12m-50 92v12m25-12v12m25-12v12" stroke="#9eb4cf" stroke-width="5" stroke-linecap="round"/></g></svg>`;
+ const desktop = `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><rect x="38" y="15" width="164" height="88" rx="8" fill="#cddbec" stroke="#829ab7" stroke-width="5"/><rect x="47" y="24" width="146" height="70" rx="3" fill="#143c6d"/><path d="M48 82l48-34 36 25 29-22 32 30v13H48z" fill="#4b9be5"/><path d="M110 104v12m-25 2h50" stroke="#dce8f6" stroke-width="6" stroke-linecap="round"/></svg>`;
+ if(id.includes("remote")) return remote;
+ if(category==="processors") return chip;
+ if(category==="monitors") return monitor;
+ if(category==="tvs") return tv;
+ if(category==="laptops") return id.includes("flatbox") || id==="desktop" ? desktop : laptop;
+ if(category==="phones" || category==="smart" || category==="accessories" || category==="parts") return `<svg class="product-illustration" viewBox="0 0 240 130" aria-hidden="true"><rect x="88" y="5" width="64" height="120" rx="13" fill="#dce8f6" stroke="#829bb8" stroke-width="4"/><rect x="95" y="15" width="50" height="96" rx="6" fill="#153b69"/><circle cx="120" cy="117" r="3" fill="#6f8eaf"/><path d="M99 87q20-30 43-4v27H99z" fill="#4b9be5"/></svg>`;
+ return monitor;
+}
+
 function renderProducts(){
  const q=search.value.trim().toLowerCase();
  const visible=products.filter(p=>(activeCategory==="all"||p.category===activeCategory)&&(`${p.name} ${p.tag} ${p.desc}`).toLowerCase().includes(q));
@@ -36,7 +53,9 @@ function renderProducts(){
  visible.forEach(p=>{
   const card=document.createElement("article");card.className="product-card";
   const art=document.createElement("div");art.className="product-art";
-  const symbol=document.createElement("span");symbol.className="product-symbol";symbol.textContent=p.symbol;art.append(symbol);
+  art.innerHTML = productIllustration(p.category, p.id);
+  art.setAttribute("role","img");
+  art.setAttribute("aria-label", `${p.name} product illustration`);
   const info=document.createElement("div");info.className="product-info";
   const tag=document.createElement("span");tag.className="product-tag";tag.textContent=p.tag;
   const title=document.createElement("h3");title.textContent=p.name;
