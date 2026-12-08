@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
 <header class="header"><a class="brand" href="#home"><b>B</b><span><strong>BAKOENA</strong><small>TECH & REPAIR</small></span></a>
-<button class="menu" aria-label="Toggle menu">☰</button><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#products">Products</a><a href="#training">Training</a><a href="#about">About</a><a href="#contact">Contact</a><button class="cart-nav" id="open-cart" type="button">Cart <span id="cart-count">0</span></button></nav></header>
+<button class="menu" aria-label="Toggle menu">☰</button><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#products">Products</a><a href="#training">Training</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><button class="cart-nav" id="open-cart" type="button">Cart <span id="cart-count">0</span></button></nav></header>
 <main>
 <section class="hero" id="home"><div><label>LOCAL TECHNOLOGY SERVICES · KWATHEMA</label><h1>Bringing your technology <em>back to life.</em></h1>
 <p>Affordable technology support, device repairs and everyday tech essentials — with customer care at the heart of what we do.</p>
@@ -52,6 +52,48 @@
 
 <section class="section" id="training"><div class="training"><div class="orb">✧</div><div><label>LEARN WITH BAKOENA</label><h2>Build practical device-repair skills.</h2><p>Interested in learning how to repair devices? Enquire about paid training and mentorship opportunities to grow your practical technology skills.</p><ul><li>Practical learning enquiries</li><li>Mentorship information</li><li>Supplier information may be shared with learners</li></ul><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/27682796195?text=Hello%2C%20I%20would%20like%20information%20about%20paid%20device%20repair%20training%20and%20mentorship.">Enquire about training ↗</a><small>Fees, programme details, dates and availability will be confirmed before enrolment.</small></div></div></section>
 <section class="section about" id="about"><div class="monogram">B<span>.</span></div><div><label>ABOUT BAKOENA</label><h2>A local business with a passion for technology.</h2><p>Bakoena Tech & Repair is a growing local business focused on affordable technology services, device support and useful products. Our aim is to help customers find practical solutions, receive respectful service and feel confident asking questions.</p><b>Neo Makosha</b><small class="role">FOUNDER</small></div></section>
+
+<section class="section reviews" id="reviews">
+  <label>YOUR EXPERIENCE MATTERS</label>
+  <h2>Share your experience with Bakoena.</h2>
+  <p class="intro">Have you used our repair services, bought a product or attended training? Your honest feedback helps us improve and serve our customers better.</p>
+  <div class="review-panel">
+    <div class="review-promise">
+      <div class="review-stars" aria-hidden="true">★★★★★</div>
+      <h3>Your feedback makes a difference.</h3>
+      <p>We want to hear what went well and where we can improve. Please share an honest review based on your own experience.</p>
+      <small>Reviews are sent to us on WhatsApp for checking. We will only publish your feedback on this website if you give us permission.</small>
+    </div>
+    <form class="review-form" id="review-form">
+      <label for="review-name">Your name (optional)</label>
+      <input id="review-name" name="name" type="text" maxlength="60" placeholder="Enter your name">
+      <label for="review-service">What was your experience about?</label>
+      <select id="review-service" name="service" required>
+        <option value="">Choose one</option>
+        <option>Phone repair</option>
+        <option>Software service</option>
+        <option>Product purchase</option>
+        <option>Training or mentorship</option>
+        <option>Customer support</option>
+        <option>Other</option>
+      </select>
+      <label for="review-rating">Your rating</label>
+      <select id="review-rating" name="rating" required>
+        <option value="">Choose a rating</option>
+        <option value="5 stars">★★★★★ — Excellent</option>
+        <option value="4 stars">★★★★☆ — Very good</option>
+        <option value="3 stars">★★★☆☆ — Good</option>
+        <option value="2 stars">★★☆☆☆ — Could be better</option>
+        <option value="1 star">★☆☆☆☆ — Needs improvement</option>
+      </select>
+      <label for="review-message">Tell us about your experience</label>
+      <textarea id="review-message" name="message" rows="4" maxlength="700" required placeholder="Write your honest feedback here..."></textarea>
+      <button class="btn green review-submit" type="submit">Send my review on WhatsApp ↗</button>
+      <small class="review-note">This opens WhatsApp with your feedback. You must press Send in WhatsApp to submit it.</small>
+    </form>
+  </div>
+</section>
+
 <section class="contact" id="contact"><div><label>LET'S TALK</label><h2>How can we help you today?</h2><p>Message us about a repair, product, training opportunity or general enquiry.</p></div><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/27682796195?text=Hello%20Bakoena%20Tech%20%26%20Repair%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Start a WhatsApp chat ↗</a></section>
 </main><footer><div class="brand"><b>B</b><span><strong>BAKOENA TECH & REPAIR</strong><small>Bringing Technology Back to Life.</small></span></div>
 <div class="details"><a href="tel:+27682796195">068 279 6195</a><a href="mailto:Bakoenatechrepair@gmail.com">Bakoenatechrepair@gmail.com</a><span>97 Tshetlo Street, Vergenoeg, KwaThema, 1575</span></div><div class="bottom">© <span id="year"></span> Bakoena Tech & Repair. All rights reserved.</div></footer>

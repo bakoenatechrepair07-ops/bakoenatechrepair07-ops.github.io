@@ -1,12 +1,17 @@
-BAKOENA TECH & REPAIR — SHOPPING CART UPDATE
+BAKOENA TECH & REPAIR — WEBSITE WITH SHOPPING CART AND CUSTOMER REVIEWS
 
-Upload index.html, style.css and script.js to the ROOT of your GitHub Pages repository and confirm replacement of the existing files. README.txt is optional.
+Files:
+- index.html
+- style.css
+- script.js
+- README.txt
 
-The cart lets customers add products with confirmed prices, adjust quantities, see a subtotal, and send the order to the business WhatsApp number (068 279 6195).
+To update your GitHub Pages website:
+1. Extract this ZIP file on your phone.
+2. Open your GitHub repository.
+3. Upload and replace index.html, style.css and script.js in the main/root folder.
+4. Commit the changes.
 
-Important limitations:
-- The cart is stored in the customer's browser; it is not a central order database.
-- WhatsApp checkout sends an enquiry/order message. It does not charge the customer.
-- No card or EFT payment gateway is connected yet.
-- Delivery/collection and stock must be confirmed directly.
-- Products without confirmed prices remain WhatsApp enquiry items.
+The customer review form sends feedback to the business WhatsApp number. The customer must press Send in WhatsApp. Reviews are not automatically published publicly. Ask customers for permission before displaying their names or feedback on the website.
+
+The shopping cart and WhatsApp checkout remain included. The cart is stored in each visitor's browser. This website does not process card payments or store orders in a central database.

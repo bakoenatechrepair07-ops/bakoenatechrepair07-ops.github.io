@@ -28,4 +28,18 @@ document.addEventListener('DOMContentLoaded',function(){
   const checkout=document.getElementById('checkout-whatsapp');
   if(checkout)checkout.addEventListener('click',()=>{if(!cart.length)return;const lines=cart.map(x=>`${x.name} x ${x.qty} = ${money(x.price*x.qty)}`).join('\n');const total=cart.reduce((s,x)=>s+x.price*x.qty,0);const msg=`Hello Bakoena Tech & Repair. I would like to place an order:\n\n${lines}\n\nSubtotal: ${money(total)}\n\nPlease confirm stock and collection/delivery arrangements.`;window.open('https://wa.me/27682796195?text='+encodeURIComponent(msg),'_blank','noopener')});
   render();
+
+  const reviewForm=document.getElementById('review-form');
+  if(reviewForm){
+    reviewForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      const name=document.getElementById('review-name').value.trim()||'Not provided';
+      const service=document.getElementById('review-service').value;
+      const rating=document.getElementById('review-rating').value;
+      const message=document.getElementById('review-message').value.trim();
+      if(!service||!rating||!message){alert('Please complete the service, rating and feedback fields.');return;}
+      const text=`Hello Bakoena Tech & Repair. I would like to share my customer feedback.\n\nName: ${name}\nExperience: ${service}\nRating: ${rating}\nFeedback: ${message}\n\nI confirm this feedback is based on my own experience.`;
+      window.open('https://wa.me/27682796195?text='+encodeURIComponent(text),'_blank','noopener');
+    });
+  }
 });
