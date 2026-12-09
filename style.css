@@ -20,3 +20,17 @@
 .consent-label span{display:flex;flex-direction:column;gap:5px}
 .consent-label strong{font-size:12px;color:#17253a}
 .consent-label small{font-size:11px;line-height:1.55;color:#667085;font-weight:400}
+
+/* Published customer testimonial with permission recorded by the business */
+.testimonial-card{max-width:760px;margin:38px auto 20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 34px;box-shadow:0 16px 40px #1d355708}
+.testimonial-stars{color:#e6a23c;letter-spacing:3px;font-size:20px}
+.testimonial-card blockquote{margin:15px 0 22px;font-size:16px;line-height:1.75;color:var(--ink)}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.testimonial-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#eaf3ff;color:#347ee3;font-weight:700}
+.testimonial-author strong,.testimonial-author small{display:block}
+.testimonial-author strong{font-size:13px}
+.testimonial-author small{font-size:10px;color:var(--muted)}
+.testimonial-invite{max-width:760px;margin:18px auto 0;padding:26px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px}
+.testimonial-invite h3{font-size:20px;margin:0 0 7px}
+.testimonial-invite p{max-width:570px;margin:0 auto 18px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.testimonial-card{padding:23px}.testimonial-card blockquote{font-size:14px}.testimonial-invite{padding:22px}}

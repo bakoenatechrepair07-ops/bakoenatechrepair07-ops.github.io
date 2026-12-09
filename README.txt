@@ -52,3 +52,11 @@ This does not automatically publish reviews on the website. The business
 should review each submission, verify it is genuine, and manually add only
 approved reviews for which permission was granted. Customers can contact the
 business to withdraw permission for future display.
+
+
+PUBLISHED CUSTOMER TESTIMONIAL
+A customer review from Karabo Makosha has been added to the Reviews section.
+The business received a FormSubmit email recording explicit permission to
+publish the review and the customer's name. Keep that email as the consent
+record. If the customer asks for the review to be removed, remove it from
+the public website.
