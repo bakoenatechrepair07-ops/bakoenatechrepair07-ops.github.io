@@ -137,36 +137,37 @@
       <div class="section-heading centered">
         <span class="eyebrow">REAL EXPERIENCES</span>
         <h2>What our customers <span>say.</span></h2>
-        <p>We value every customer’s experience. Approved reviews will be featured here as our community shares its stories.</p>
+        <p>We value every customer’s experience. Honest customer experiences, shared with permission, are published automatically.</p>
       </div>
       <div class="testimonial-list" id="testimonialList" aria-live="polite">
         <p class="testimonial-loading">Loading approved customer reviews...</p>
       </div>
       <div class="testimonial-invite">
         <h3>Your experience could inspire someone.</h3>
-        <p>Have you bought a device, attended a class or used a repair service from Bakoena Tech & Repair? Share your honest feedback and, with your permission, we may feature it here.</p>
+        <p>Have you bought a product or used a repair service? Share your honest experience. If you give permission, your review will appear automatically.</p>
         <a class="button button-primary" href="#feedback">Share your experience</a>
       </div>
-      <p class="testimonial-privacy">Customer reviews are added to this page only after they have been checked and permission to publish has been given. Feedback submitted through the form is private by default.</p>
+      <p class="testimonial-privacy">Reviews are published automatically only when the customer ticks the permission box. Feedback without permission remains private.</p>
     </section>
 
     <section class="section feedback-section" id="feedback">
-      <div class="feedback-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>Customer <span>feedback.</span></h2><p>Tell us about your experience or share an idea. Share your experience directly with Bakoena Tech & Repair. Reviews you allow us to publish are checked by the owner before appearing here. No WhatsApp is required.</p><div class="feedback-note">Your feedback is sent to our business email. Please do not include passwords, banking details or other private information.</div></div>
+      <div class="feedback-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>Customer <span>feedback.</span></h2><p>Tell us about your experience with a product or repair. Reviews are published automatically only when you give permission. No WhatsApp is required.</p><div class="feedback-note">Your feedback is sent to our business email. Please do not include passwords, banking details or other private information.</div></div>
       <iframe name="feedbackEmailFrame" title="Feedback email submission" class="visually-hidden-frame"></iframe>\n      <form id="feedbackForm" class="feedback-form"
         action="https://formsubmit.co/Bakoenatechrepair07@gmail.com" method="POST" target="feedbackEmailFrame">
         <input type="hidden" name="_subject" value="New customer feedback - Bakoena Tech & Repair">
         <input type="hidden" name="_template" value="table">\n        <input type="text" name="_honey" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label for="feedbackName">Your name</label><input id="feedbackName" name="name" required maxlength="70" placeholder="Enter your name">
         <label for="feedbackEmail">Your email (optional, if you would like us to reply)</label><input id="feedbackEmail" name="email" type="email" maxlength="120" placeholder="you@example.com">
+        <label for="feedbackExperience">What was your experience?</label><select id="feedbackExperience" name="experience" required><option value="">Choose an experience</option><option>Product purchase</option><option>Phone repair</option><option>LCD repair</option><option>Screen replacement</option><option>Other repair</option><option>Other service</option></select>
         <label for="feedbackRating">How was your experience?</label><select id="feedbackRating" name="rating" required><option value="">Choose a rating</option><option>Excellent</option><option>Good</option><option>Average</option><option>Needs improvement</option></select>
         <label for="feedbackMessage">Your feedback</label><textarea id="feedbackMessage" name="message" required maxlength="1000" rows="4" placeholder="Write your feedback or suggestion..."></textarea>
         <div class="consent-box">
           <label class="consent-label" for="publishPermission">
             <input id="publishPermission" name="permission_to_publish" type="checkbox" value="YES — I give Bakoena Tech & Repair permission to publish my feedback and the name I provided on its website.">
-            <span><strong>Allow my review to appear on the website (optional)</strong><small>I give Bakoena Tech & Repair permission to publish my feedback and the name I provided on its website. I understand that my feedback will still be sent privately if I leave this box unticked.</small></span>
+            <span><strong>Publish my review on the website (optional)</strong><small>I give Bakoena Tech & Repair permission to publish my name, experience, rating and feedback on its website automatically. If I leave this box unticked, my feedback will remain private.</small></span>
           </label>
         </div>
-        <button class="button button-primary" type="submit">Send feedback</button><p class="form-status" id="feedbackStatus" role="status">Your feedback will be emailed to our business inbox and saved for review management once the review system is connected.</p>
+        <button class="button button-primary" type="submit">Send feedback</button><p class="form-status" id="feedbackStatus" role="status">Your feedback will be sent to the business. Reviews with your permission will be published automatically.</p>
       </form>
     </section>
 

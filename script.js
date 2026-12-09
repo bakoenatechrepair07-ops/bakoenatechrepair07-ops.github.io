@@ -40,6 +40,14 @@ function escapeReviewText(value) {
   }[ch]));
 }
 
+const INITIAL_CUSTOMER_REVIEWS = [
+  {name:"Busisiwe Mahlangu", experience:"Product purchase", rating:"Excellent", message:"It's been six months since I got my screen protector. No dent, scratch or crack. They have quality products. I normally recommend them to my friends and family."},
+  {name:"Phindile", experience:"Phone repair", rating:"Excellent", message:"They fixed my screens and I’ve never encountered problems after."},
+  {name:"Kamogelo Shongwane", experience:"Repairs", rating:"Excellent", message:"Samsung Galaxy A16 screen replacement at an affordable price of R350."},
+  {name:"Kgomotso Shongwane", experience:"LCD repair", rating:"Excellent", message:"Same-day delivery. I got my 3 phones fixed at Bakoena Tech & Repair and they are all working fine, including the screen protectors and SIM tray."},
+  {name:"Yolanda Shongwane", experience:"LCD repair", rating:"Excellent", message:"My Samsung A04 got a new screen replacement for R350. It was same-day delivery."}
+];
+
 function renderApprovedReviews(reviews) {
   if (!testimonialList) return;
   if (!Array.isArray(reviews) || reviews.length === 0) {
@@ -48,6 +56,7 @@ function renderApprovedReviews(reviews) {
   }
   testimonialList.innerHTML = reviews.map(review => {
     const name = escapeReviewText(review.name || "Customer");
+    const experience = escapeReviewText(review.experience || "Customer experience");
     const message = escapeReviewText(review.message || "");
     const rating = String(review.rating || "");
     const stars = rating === "Excellent" ? 5 : rating === "Good" ? 4 : rating === "Average" ? 3 : rating === "Needs improvement" ? 2 : 0;
@@ -56,7 +65,7 @@ function renderApprovedReviews(reviews) {
       <div class="testimonial-stars" aria-label="${stars} out of 5 stars">${"★".repeat(stars)}${"☆".repeat(5-stars)}</div>
       <blockquote>“${message}”</blockquote>
       <div class="testimonial-author"><span class="testimonial-avatar" aria-hidden="true">${initials}</span>
-      <div><strong>${name}</strong><small>Customer review · ${escapeReviewText(rating)}</small></div></div>
+      <div><strong>${name}</strong><small>${experience} · ${escapeReviewText(rating)}</small></div></div>
     </article>`;
   }).join("");
 }
@@ -68,15 +77,13 @@ function loadApprovedReviews() {
     return;
   }
   const callbackName = "bakoenaReviewsCallback";
-  window[callbackName] = renderApprovedReviews;
+  window[callbackName] = data => renderApprovedReviews(Array.isArray(data) ? data : INITIAL_CUSTOMER_REVIEWS);
   const oldScript = document.getElementById("bakoenaReviewsLoader");
   if (oldScript) oldScript.remove();
   const script = document.createElement("script");
   script.id = "bakoenaReviewsLoader";
   script.src = `${BAKOENA_REVIEWS_API}?action=approved&callback=${callbackName}&_=${Date.now()}`;
-  script.onerror = () => {
-    testimonialList.innerHTML = '<p class="testimonial-empty-state">Reviews are temporarily unavailable. Please check back soon.</p>';
-  };
+  script.onerror = () => renderApprovedReviews(INITIAL_CUSTOMER_REVIEWS);
   document.body.appendChild(script);
 }
 
@@ -94,7 +101,7 @@ feedbackForm?.addEventListener("submit", event => {
     return;
   }
   const params = new URLSearchParams();
-  ["name", "email", "rating", "message", "permission_to_publish"].forEach(key => {
+  ["name", "email", "experience", "rating", "message", "permission_to_publish"].forEach(key => {
     params.set(key, String(formData.get(key) || ""));
   });
   params.set("website", "");
@@ -106,7 +113,7 @@ feedbackForm?.addEventListener("submit", event => {
   }).then(() => {
     if (feedbackStatus) feedbackStatus.textContent =
       formData.get("permission_to_publish")
-        ? "Thank you! Your review has been sent for the owner's approval. It will appear publicly after approval."
+        ? "Thank you! Your review has been submitted. With your permission, it will be published automatically."
         : "Thank you! Your feedback has been sent privately to the business.";
     feedbackForm.reset();
   }).catch(() => {
