@@ -34,3 +34,10 @@
 .testimonial-invite h3{font-size:20px;margin:0 0 7px}
 .testimonial-invite p{max-width:570px;margin:0 auto 18px;color:var(--muted);font-size:12px}
 @media(max-width:700px){.testimonial-card{padding:23px}.testimonial-card blockquote{font-size:14px}.testimonial-invite{padding:22px}}
+
+/* Automatic review publishing and private review submission helpers */
+.testimonial-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;max-width:1000px;margin:38px auto 20px}
+.testimonial-list .testimonial-card{width:100%;margin:0}
+.testimonial-loading,.testimonial-empty-state{grid-column:1/-1;text-align:center;padding:25px;color:var(--muted);font-size:13px}
+.visually-hidden-frame{position:absolute;width:1px;height:1px;border:0;left:-9999px}
+.honeypot-field{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}

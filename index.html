@@ -139,14 +139,9 @@
         <h2>What our customers <span>say.</span></h2>
         <p>We value every customer’s experience. Approved reviews will be featured here as our community shares its stories.</p>
       </div>
-      <article class="testimonial-card">
-        <div class="testimonial-stars" aria-label="Excellent rating">★★★★★</div>
-        <blockquote>“I got my 2 devices fixed at Bakoena TR and I'm happy with their services. It was fast and they are reliable. I also recommended a friend of mine and he's also happy.”</blockquote>
-        <div class="testimonial-author">
-          <span class="testimonial-avatar" aria-hidden="true">K</span>
-          <div><strong>Karabo Makosha</strong><small>Verified customer feedback · Excellent</small></div>
-        </div>
-      </article>
+      <div class="testimonial-list" id="testimonialList" aria-live="polite">
+        <p class="testimonial-loading">Loading approved customer reviews...</p>
+      </div>
       <div class="testimonial-invite">
         <h3>Your experience could inspire someone.</h3>
         <p>Have you bought a device, attended a class or used a repair service from Bakoena Tech & Repair? Share your honest feedback and, with your permission, we may feature it here.</p>
@@ -156,11 +151,11 @@
     </section>
 
     <section class="section feedback-section" id="feedback">
-      <div class="feedback-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>Customer <span>feedback.</span></h2><p>Tell us about your experience or share an idea. Your feedback is sent directly to Bakoena Tech & Repair by email. No WhatsApp is required.</p><div class="feedback-note">Your feedback is sent to our business email. Please do not include passwords, banking details or other private information.</div></div>
-      <form id="feedbackForm" class="feedback-form"
-        action="https://formsubmit.co/Bakoenatechrepair07@gmail.com" method="POST">
+      <div class="feedback-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>Customer <span>feedback.</span></h2><p>Tell us about your experience or share an idea. Share your experience directly with Bakoena Tech & Repair. Reviews you allow us to publish are checked by the owner before appearing here. No WhatsApp is required.</p><div class="feedback-note">Your feedback is sent to our business email. Please do not include passwords, banking details or other private information.</div></div>
+      <iframe name="feedbackEmailFrame" title="Feedback email submission" class="visually-hidden-frame"></iframe>\n      <form id="feedbackForm" class="feedback-form"
+        action="https://formsubmit.co/Bakoenatechrepair07@gmail.com" method="POST" target="feedbackEmailFrame">
         <input type="hidden" name="_subject" value="New customer feedback - Bakoena Tech & Repair">
-        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_template" value="table">\n        <input type="text" name="_honey" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label for="feedbackName">Your name</label><input id="feedbackName" name="name" required maxlength="70" placeholder="Enter your name">
         <label for="feedbackEmail">Your email (optional, if you would like us to reply)</label><input id="feedbackEmail" name="email" type="email" maxlength="120" placeholder="you@example.com">
         <label for="feedbackRating">How was your experience?</label><select id="feedbackRating" name="rating" required><option value="">Choose a rating</option><option>Excellent</option><option>Good</option><option>Average</option><option>Needs improvement</option></select>
@@ -171,7 +166,7 @@
             <span><strong>Allow my review to appear on the website (optional)</strong><small>I give Bakoena Tech & Repair permission to publish my feedback and the name I provided on its website. I understand that my feedback will still be sent privately if I leave this box unticked.</small></span>
           </label>
         </div>
-        <button class="button button-primary" type="submit">Send feedback</button><p class="form-status" id="feedbackStatus" role="status">Your feedback will be emailed to our business inbox.</p>
+        <button class="button button-primary" type="submit">Send feedback</button><p class="form-status" id="feedbackStatus" role="status">Your feedback will be emailed to our business inbox and saved for review management once the review system is connected.</p>
       </form>
     </section>
 

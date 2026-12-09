@@ -60,3 +60,7 @@ The business received a FormSubmit email recording explicit permission to
 publish the review and the customer's name. Keep that email as the consent
 record. If the customer asks for the review to be removed, remove it from
 the public website.
+
+
+AUTOMATIC REVIEW APPROVAL
+See SETUP_GUIDE.txt and Code.gs. Google Apps Script + a private Google Sheet are required. The website does not connect until the Web App /exec URL is added to script.js and the updated files are published to GitHub Pages.

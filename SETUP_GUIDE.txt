@@ -1,0 +1,66 @@
+BAKOENA TECH & REPAIR — AUTOMATIC CUSTOMER REVIEWS
+==================================================
+
+WHAT THIS DOES
+- Customer feedback continues to be emailed to Bakoenatechrepair07@gmail.com via FormSubmit.
+- Feedback with publication permission is saved as PENDING in a Google Sheet.
+- Feedback without publication permission is saved as PRIVATE.
+- Only rows with Permission to Publish = YES AND Status = APPROVED are shown publicly.
+- Karabo Makosha's review is added as APPROVED because the owner received the customer's explicit permission.
+
+IMPORTANT
+This is not connected until you complete the Google setup below and paste the Web App URL into script.js. The static website alone cannot create or approve a central review database.
+
+PART A — CREATE THE REVIEW DATABASE
+1. On your phone or computer, sign in to the Google account you want to use to manage Bakoena reviews.
+2. Open https://script.google.com/
+3. Tap New project.
+4. Delete the sample code and paste all the code from Code.gs (included in this ZIP).
+5. Save the project. Name it Bakoena Customer Reviews.
+6. At the top, choose the function setupReviews and tap Run.
+7. Google will ask for permission. Review and authorize the script using your Google account.
+8. Run setupReviews again if needed. In the execution log, find the line beginning REVIEWS SPREADSHEET. Open that Google Sheet.
+   The Sheet is your private review approval dashboard.
+
+PART B — DEPLOY THE WEB APP
+1. In Apps Script, tap Deploy > New deployment.
+2. Tap the gear/type selector and choose Web app.
+3. Description: Bakoena public review service.
+4. Execute as: Me.
+5. Who has access: Anyone.
+6. Tap Deploy and complete any authorization prompt.
+7. Copy the Web app URL. It must end in /exec.
+
+PART C — CONNECT THE WEBSITE
+1. Extract the ZIP package on your phone/computer.
+2. Open script.js in a text editor.
+3. Find this line:
+   const BAKOENA_REVIEWS_API = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+4. Replace the placeholder text with your actual /exec URL, keeping the quotation marks.
+   Example format only: const BAKOENA_REVIEWS_API = "https://script.google.com/macros/s/....../exec";
+5. Save script.js.
+6. Upload and commit the five website files to the MAIN folder of your GitHub repository, replacing the existing files:
+   index.html, style.css, script.js, logo.svg, README.txt
+7. Wait for GitHub Pages to update, then refresh the website.
+
+HOW TO APPROVE REVIEWS
+1. Open the Google Sheet created by setupReviews().
+2. Look at the Status column (column G).
+3. For a review where Permission to Publish is YES, change Status from PENDING to APPROVED.
+4. Save the cell. The review will appear in the website Reviews section when the site next loads.
+5. To hide a review later, change Status to REJECTED.
+6. Reviews with Permission to Publish = NO are PRIVATE and must not be approved for public display.
+
+SECURITY AND PRIVACY
+- Keep the Google Sheet private. Do not share it publicly.
+- Never share your Google account password.
+- Do not publish customer email addresses.
+- Only approve genuine reviews where explicit permission was given.
+- The public endpoint only returns approved reviews, not pending/private records.
+- The website uses the existing FormSubmit email notification as a separate notification channel.
+- If you edit Code.gs after deployment, create a new deployment version (Deploy > Manage deployments > Edit > New version > Deploy).
+
+TROUBLESHOOTING
+- If reviews do not load, check that the /exec URL is correct in script.js and that the Web App deployment is set to Anyone.
+- If the endpoint changes, update script.js and upload it to GitHub.
+- Test with a sample review and verify it appears as PENDING in the Sheet before approving it.
